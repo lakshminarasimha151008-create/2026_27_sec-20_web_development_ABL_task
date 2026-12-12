@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StartUp - Build Your Future</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f8faff;
+            color: #222;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: white;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #5145cd;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        .btn {
+            background: #5145cd;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 100px 8%;
+            gap: 40px;
+        }
+
+        .hero-content {
+            max-width: 550px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #5145cd;
+        }
+
+        .hero p {
+            color: #666;
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .hero img {
+            width: 45%;
+            border-radius: 20px;
+        }
+
+        /* Services */
+        .services {
+            text-align: center;
+            padding: 70px 8%;
+            background: white;
+        }
+
+        .services h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .service-container {
+            display: flex;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            flex: 1;
+            padding: 35px 25px;
+            background: #f8faff;
+            border-radius: 15px;
+        }
+
+        .card h3 {
+            margin: 15px 0;
+            color: #5145cd;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .contact h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background: #17152c;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Responsive Design */
+        @media(max-width: 768px) {
+            nav {
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            nav ul {
+                gap: 12px;
+                flex-wrap: wrap;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 60px 8%;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero img {
+                width: 100%;
+            }
+
+            .service-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">StartUp.</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="btn">Get Started</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Build Your <span>Dream</span> Business With Us</h1>
+
+            <p>
+                We help startups grow with innovative web solutions,
+                creative designs and powerful digital experiences.
+            </p>
+
+            <a href="#services" class="btn">Explore Services</a>
+        </div>
+
+        <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800"
+            alt="Modern startup workspace"
+        >
+
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+
+        <h2>What We Offer</h2>
+        <p>Everything you need to grow your business online.</p>
+
+        <div class="service-container">
+
+            <div class="card">
+                <h3>💻 Web Development</h3>
+                <p>Build responsive and modern websites for your business.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎨 UI/UX Design</h3>
+                <p>Create beautiful and user-friendly digital experiences.</p>
+            </div>
+
+            <div class="card">
+                <h3>🚀 Digital Growth</h3>
+                <p>Grow your startup with smart digital strategies.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Ready to Start Your Journey?</h2>
+        <p>Let's build something amazing together.</p>
+
+        <br>
+
+        <button class="btn" onclick="showMessage()">
+            Contact Us
+        </button>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 StartUp. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Thank you for your interest! Let's connect.");
+        }
+    </script>
+
+</body>
+</html>
